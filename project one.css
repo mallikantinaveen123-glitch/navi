@@ -1,0 +1,90 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page layout */
+body {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+}
+
+.page-title {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Card */
+.card {
+    background-color: #fff8dc;
+    width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid #333;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image */
+.profile-img {
+    width: 130px;
+    height: 120px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Text */
+.name {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.role {
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 6px 0;
+}
+
+.contact a {
+    color: #000;
+    text-decoration: none;
+}
+
+/* Social links */
+.social-links {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.social-links a {
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #444;
+}
